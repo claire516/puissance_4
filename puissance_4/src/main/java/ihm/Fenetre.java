@@ -27,6 +27,7 @@ public class Fenetre extends javax.swing.JFrame {
     
     public Fenetre() {
     initComponents();
+    getContentPane().setBackground(new Color(36, 74, 115));
     btnColonne0.addActionListener(evt -> traiterPose(0));
     btnColonne1.addActionListener(evt -> traiterPose(1));
     btnColonne5.addActionListener(evt -> traiterPose(5));
@@ -71,24 +72,24 @@ public class Fenetre extends javax.swing.JFrame {
                 casesGraphiques[ligneAffichee][colonne];
 
             bouton.setText("");
-            bouton.setBackground(new java.awt.Color(35, 85, 160));
-            bouton.setOpaque(true);
+            bouton.setOpaque(false);
 
             if (cellule.estOccupee()) {
-                bouton.setText("●");
-                bouton.setFont(new java.awt.Font("Arial", java.awt.Font.BOLD, 32));
 
                 if (cellule.getJeton().getCouleur().equals("rouge")) {
-                    bouton.setForeground(java.awt.Color.RED);
-                } 
-                
-                else {
-                    bouton.setForeground(java.awt.Color.YELLOW);
+                    bouton.setBackground(new Color(255, 79, 135));
+                } else {
+                    bouton.setBackground(new Color(199, 125, 255));
                 }
+
+            }
+            else {
+                bouton.setBackground(java.awt.Color.WHITE);
             }
         }
     }
     }
+    
     
     private void actualiserTour() {
 
@@ -100,12 +101,12 @@ public class Fenetre extends javax.swing.JFrame {
     String nom = partie.getJoueurCourant().getNom();
     String couleur = partie.getJoueurCourant().getCouleur();
 
-    lblTour.setText("Au tour de " + nom + " (" + couleur + ")");
+    lblTour.setText("Au tour de " + nom );
 
     if (couleur.equals("rouge")) {
-        lblTour.setForeground(java.awt.Color.RED);
+        lblTour.setForeground(new Color(255, 79, 135));
     } else {
-        lblTour.setForeground(java.awt.Color.YELLOW);
+        lblTour.setForeground(new Color(199, 125, 255));
     }
     }
 
@@ -179,61 +180,100 @@ public class Fenetre extends javax.swing.JFrame {
         btnColonne4 = new javax.swing.JButton();
         btnColonne5 = new javax.swing.JButton();
         btnColonne6 = new javax.swing.JButton();
-        jButton1 = new javax.swing.JButton();
-        jButton2 = new javax.swing.JButton();
-        jButton3 = new javax.swing.JButton();
-        jButton4 = new javax.swing.JButton();
-        jButton5 = new javax.swing.JButton();
-        jButton6 = new javax.swing.JButton();
-        jButton7 = new javax.swing.JButton();
-        jButton8 = new javax.swing.JButton();
-        jButton9 = new javax.swing.JButton();
-        jButton10 = new javax.swing.JButton();
-        jButton11 = new javax.swing.JButton();
-        jButton12 = new javax.swing.JButton();
-        jButton13 = new javax.swing.JButton();
-        jButton14 = new javax.swing.JButton();
-        jButton15 = new javax.swing.JButton();
-        jButton16 = new javax.swing.JButton();
-        jButton17 = new javax.swing.JButton();
-        jButton18 = new javax.swing.JButton();
-        jButton19 = new javax.swing.JButton();
-        jButton20 = new javax.swing.JButton();
-        jButton21 = new javax.swing.JButton();
-        jButton22 = new javax.swing.JButton();
-        jButton23 = new javax.swing.JButton();
-        jButton24 = new javax.swing.JButton();
-        jButton25 = new javax.swing.JButton();
-        jButton26 = new javax.swing.JButton();
-        jButton27 = new javax.swing.JButton();
-        jButton28 = new javax.swing.JButton();
-        jButton29 = new javax.swing.JButton();
-        jButton30 = new javax.swing.JButton();
-        jButton31 = new javax.swing.JButton();
-        jButton32 = new javax.swing.JButton();
-        jButton33 = new javax.swing.JButton();
-        jButton34 = new javax.swing.JButton();
-        jButton35 = new javax.swing.JButton();
-        jButton36 = new javax.swing.JButton();
-        jButton37 = new javax.swing.JButton();
-        jButton38 = new javax.swing.JButton();
-        jButton39 = new javax.swing.JButton();
-        jButton40 = new javax.swing.JButton();
-        jButton41 = new javax.swing.JButton();
-        jButton42 = new javax.swing.JButton();
+        jButton1 = new RoundedButton();
+        jButton2 = new RoundedButton();
+        jButton3 = new RoundedButton();
+        jButton4 = new RoundedButton();
+        jButton5 = new RoundedButton();
+        jButton6 = new RoundedButton();
+        jButton7 = new RoundedButton();
+        jButton8 = new RoundedButton()
+        ;
+        jButton9 = new RoundedButton()
+        ;
+        jButton10 = new RoundedButton()
+        ;
+        jButton11 = new RoundedButton()
+        ;
+        jButton12 = new RoundedButton()
+        ;
+        jButton13 = new RoundedButton()
+        ;
+        jButton14 = new RoundedButton()
+        ;
+        jButton15 = new RoundedButton()
+        ;
+        jButton16 = new RoundedButton()
+        ;
+        jButton17 = new RoundedButton()
+        ;
+        jButton18 = new RoundedButton()
+        ;
+        jButton19 = new RoundedButton()
+        ;
+        jButton20 = new RoundedButton()
+        ;
+        jButton21 = new RoundedButton()
+        ;
+        jButton22 = new RoundedButton()
+        ;
+        jButton23 = new RoundedButton()
+        ;
+        jButton24 = new RoundedButton()
+        ;
+        jButton25 = new RoundedButton()
+        ;
+        jButton26 = new RoundedButton()
+        ;
+        jButton27 = new RoundedButton()
+        ;
+        jButton28 = new RoundedButton()
+        ;
+        jButton29 = new RoundedButton()
+        ;
+        jButton30 = new RoundedButton()
+        ;
+        jButton31 = new RoundedButton()
+        ;
+        jButton32 = new RoundedButton()
+        ;
+        jButton33 = new RoundedButton()
+        ;
+        jButton34 = new RoundedButton()
+        ;
+        jButton35 = new RoundedButton()
+        ;
+        jButton36 = new RoundedButton()
+        ;
+        jButton37 = new RoundedButton()
+        ;
+        jButton38 = new RoundedButton()
+        ;
+        jButton39 = new RoundedButton()
+        ;
+        jButton40 = new RoundedButton()
+        ;
+        jButton41 = new RoundedButton()
+        ;
+        jButton42 = new RoundedButton()
+        ;
         lblTour = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        setBackground(new java.awt.Color(204, 204, 255));
 
         titre.setFont(new java.awt.Font("PMingLiU-ExtB", 1, 18)); // NOI18N
+        titre.setForeground(new java.awt.Color(51, 51, 51));
         titre.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         titre.setText("PUISSANCE 4");
 
         JR.setFont(new java.awt.Font("Segoe UI", 0, 10)); // NOI18N
-        JR.setText("Joueur rouge :");
+        JR.setForeground(new java.awt.Color(255, 79, 135));
+        JR.setText("Joueur rose :");
 
         JJ.setFont(new java.awt.Font("Segoe UI", 0, 10)); // NOI18N
-        JJ.setText("Joueur Jaune :");
+        JJ.setForeground(new java.awt.Color(199, 125, 255));
+        JJ.setText("Joueur violet :");
 
         txtJoueurRouge.setFont(new java.awt.Font("Segoe UI", 0, 10)); // NOI18N
         txtJoueurRouge.setText("Prénom 1");
@@ -273,9 +313,6 @@ public class Fenetre extends javax.swing.JFrame {
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(layout.createSequentialGroup()
-                .addComponent(titre, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                .addContainerGap())
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
                 .addContainerGap()
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -391,11 +428,12 @@ public class Fenetre extends javax.swing.JFrame {
                         .addComponent(btnColonne5, javax.swing.GroupLayout.PREFERRED_SIZE, 45, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addGap(18, 18, 18)
                         .addComponent(btnColonne6, javax.swing.GroupLayout.PREFERRED_SIZE, 45, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                .addContainerGap())
+                .addGap(14, 14, 14))
             .addGroup(layout.createSequentialGroup()
                 .addContainerGap()
                 .addComponent(lblTour, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                 .addContainerGap())
+            .addComponent(titre, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
