@@ -263,7 +263,6 @@ public class Fenetre extends javax.swing.JFrame {
         setBackground(new java.awt.Color(204, 204, 255));
 
         titre.setFont(new java.awt.Font("PMingLiU-ExtB", 1, 18)); // NOI18N
-        titre.setForeground(new java.awt.Color(51, 51, 51));
         titre.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         titre.setText("PUISSANCE 4");
 
@@ -277,8 +276,6 @@ public class Fenetre extends javax.swing.JFrame {
 
         txtJoueurRouge.setFont(new java.awt.Font("Segoe UI", 0, 10)); // NOI18N
         txtJoueurRouge.setText("Prénom 1");
-        txtJoueurRouge.setSelectedTextColor(new java.awt.Color(255, 153, 153));
-        txtJoueurRouge.setSelectionColor(new java.awt.Color(255, 153, 153));
         txtJoueurRouge.addActionListener(this::txtJoueurRougeActionPerformed);
 
         txtJoueurJaune.setFont(new java.awt.Font("Segoe UI", 0, 10)); // NOI18N
@@ -316,14 +313,12 @@ public class Fenetre extends javax.swing.JFrame {
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
                 .addContainerGap()
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addGroup(layout.createSequentialGroup()
-                        .addComponent(JJ)
-                        .addGap(18, 18, 18)
-                        .addComponent(txtJoueurJaune, javax.swing.GroupLayout.PREFERRED_SIZE, 77, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGroup(layout.createSequentialGroup()
-                        .addComponent(JR)
-                        .addGap(18, 18, 18)
-                        .addComponent(txtJoueurRouge, javax.swing.GroupLayout.PREFERRED_SIZE, 77, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                    .addComponent(JJ)
+                    .addComponent(JR))
+                .addGap(18, 18, 18)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(txtJoueurRouge, javax.swing.GroupLayout.PREFERRED_SIZE, 77, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(txtJoueurJaune, javax.swing.GroupLayout.PREFERRED_SIZE, 77, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                 .addComponent(btnDemarrer, javax.swing.GroupLayout.PREFERRED_SIZE, 98, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(76, 76, 76))
